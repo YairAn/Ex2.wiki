@@ -1,5 +1,8 @@
 **This class represents a directional weighted graph.**
-**The class has a road-system or communication network in mind - and should support a large number of nodes (over 100,000)**
+**The class has a road-system or communication network in mind - and should support a large number of nodes (over 100,000)**.This class implements the graph interface, representing a basic graph that contains edges and verticles.
+
+This graph contains HASH MAP of Dnodes(the graph Vertices)  And enables the following functions.
+
 
 **DGraph class-** _public DGraph(DGraph g)deep copy constractor
 
